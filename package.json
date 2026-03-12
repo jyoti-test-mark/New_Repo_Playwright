@@ -1,0 +1,23 @@
+{
+  "name": "new_repo_playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jyoti-test-mark/New_Repo_Playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jyoti-test-mark/New_Repo_Playwright/issues"
+  },
+  "homepage": "https://github.com/jyoti-test-mark/New_Repo_Playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.4.0"
+  }
+}
